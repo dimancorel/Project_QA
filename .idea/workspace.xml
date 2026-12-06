@@ -5,15 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f9623117-3317-4a1d-bb1f-130104a8f121" name="Changes" comment="commit3">
-      <change afterPath="$PROJECT_DIR$/POM/pages/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/POM/pages/base_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/POM/pages/locators.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/POM/pages/main_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/POM/test_login_page.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_05_11_2026_11_23_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_05_11_2026_11_23__Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/POM/pages/product_page.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/POM/test_product_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Project_QA.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Project_QA.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/pySourceRootDetection.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/pySourceRootDetection.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POM/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/POM/pages/basket_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POM/conftest.py" beforeDir="false" afterPath="$PROJECT_DIR$/POM/conftest.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POM/pages/base_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/POM/pages/base_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POM/pages/locators.py" beforeDir="false" afterPath="$PROJECT_DIR$/POM/pages/locators.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POM/pages/main_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/POM/pages/main_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/POM/test_login_page.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/POM/test_main_page.py" beforeDir="false" afterPath="$PROJECT_DIR$/POM/test_main_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/POM/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,96 +58,102 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python tests.Python tests in 3_2.py.executor": "Run",
-    "Python tests.Python tests in pytest_mark.py.executor": "Run",
-    "Python tests.Python tests in test_3_2.py.executor": "Run",
-    "Python tests.Python tests in test_3_2_13st.py.executor": "Run",
-    "Python tests.Python tests in test_abs_project.py.executor": "Run",
-    "Python tests.Python tests in test_fixture7.py.executor": "Run",
-    "Python tests.Python tests in test_fixture7_class.py.executor": "Run",
-    "Python tests.Python tests in test_input_text.py.executor": "Run",
-    "Python tests.Python tests in test_login_page.py (2).executor": "Run",
-    "Python tests.Python tests in test_login_page.py.executor": "Run",
-    "Python tests.Python tests in test_main_page.py (2).executor": "Run",
-    "Python tests.Python tests in test_main_page.py.executor": "Run",
-    "Python tests.Python tests in test_xfail.py.executor": "Run",
-    "Python.Unique_selectors.executor": "Run",
-    "Python.conftest.executor": "Run",
-    "Python.explicit_wait.executor": "Run",
-    "Python.temp2.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "deletionFromPopupRequiresConfirmation": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/MSI/PycharmProjects/Project_QA/POM",
-    "node.js.detected.package.jshint": "true",
-    "node.js.selected.package.jshint": "",
-    "settings.editor.selected.configurable": "editor.preferences.completion.inline"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python tests.Python tests in 3_2.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in pytest_mark.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_3_2.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_3_2_13st.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_abs_project.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_basket.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_book_page.py (2).executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_book_page.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_fixture7.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_fixture7_class.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_input_text.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_login_page.py (2).executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_login_page.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_main_page.py (2).executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_main_page.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_product_page.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python tests.Python tests in test_xfail.py.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Unique_selectors.executor&quot;: &quot;Run&quot;,
+    &quot;Python.conftest.executor&quot;: &quot;Run&quot;,
+    &quot;Python.explicit_wait.executor&quot;: &quot;Run&quot;,
+    &quot;Python.temp2.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/MSI/PycharmProjects/Project_QA/POM_training/tests&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.completion.inline&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM_training\tests" />
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM_training\Pages" />
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM_training" />
       <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM" />
       <recent name="C:\Users\MSI\PycharmProjects\Project_QA\API_req_MP_pytest\standalone\Page_obj" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM\pages" />
-      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\API_req_MP_pytest\standalone" />
-      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\API_req_MP_pytest\standalone\Page_object" />
-      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\API_req_MP_pytest\standalone\Page_obj" />
-      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\API_req_MP_pytest\standalone\Page_Object\pages" />
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM" />
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM_training" />
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM_training\Pages" />
+      <recent name="C:\Users\MSI\PycharmProjects\Project_QA\POM_training\ages" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests in test_main_page.py">
-    <configuration name="Python tests in test_login_page.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="Project_QA" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;-v --tb\u003dline --language\u003den&quot;" />
-      <option name="_new_target" value="&quot;$PROJECT_DIR$/POM/test_login_page.py&quot;" />
-      <option name="_new_targetType" value="&quot;PATH&quot;" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python tests.Python tests in test_product_page.py">
     <configuration name="Python tests in test_main_page.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="Project_QA" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="PARENT_ENVS" value="true" />
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/POM" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="_new_additionalArguments" value="&quot;-v --tb\u003dline --language\u003den&quot;" />
+      <option name="_new_additionalArguments" value="&quot;-s -v --tb\u003dline --language\u003den&quot;" />
       <option name="_new_target" value="&quot;$PROJECT_DIR$/POM/test_main_page.py&quot;" />
       <option name="_new_targetType" value="&quot;PATH&quot;" />
       <method v="2" />
     </configuration>
+    <configuration name="Python tests in test_product_page.py" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Project_QA" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/POM" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;-s -v --tb\u003dline --language\u003den&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/POM/test_product_page.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
     <list>
-      <item itemvalue="Python tests.Python tests in test_login_page.py" />
+      <item itemvalue="Python tests.Python tests in test_product_page.py" />
       <item itemvalue="Python tests.Python tests in test_main_page.py" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Python tests.Python tests in test_product_page.py" />
         <item itemvalue="Python tests.Python tests in test_main_page.py" />
-        <item itemvalue="Python tests.Python tests in test_login_page.py" />
-        <item itemvalue="Python tests.Python tests in test_main_page.py (2)" />
       </list>
     </recent_temporary>
   </component>
@@ -210,7 +220,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796127215805</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="commit3">
+      <option name="closed" value="true" />
+      <created>1796300543398</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796300543398</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

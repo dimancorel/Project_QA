@@ -3,7 +3,10 @@
   <component name="PySourceRootDetectionService">
     <option name="sourcePathsSet">
       <set>
+        <option value="$PROJECT_DIR$/POM_train" />
         <option value="$PROJECT_DIR$/API_req_MP_pytest/standalone" />
+        <option value="$PROJECT_DIR$/POM_training" />
+        <option value="$PROJECT_DIR$/API_req_MP_pytest/standalone/Page_object" />
       </set>
     </option>
   </component>

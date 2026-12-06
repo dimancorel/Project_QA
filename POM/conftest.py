@@ -3,7 +3,7 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 
 
-@pytest.fixture(scope="function")# если session то browser каждый раз
+@pytest.fixture(scope="function")  # если session то browser каждый раз
 def browser():
     print("\nstart browser for test..")
     options = Options()
@@ -12,6 +12,7 @@ def browser():
     yield browser
     print("\nquit browser..")
     browser.quit()
+
 
 def pytest_addoption(parser):
     parser.addoption("--language", action="store", default="en")
