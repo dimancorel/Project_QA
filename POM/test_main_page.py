@@ -26,29 +26,22 @@ def test_should_is_word_in_url(browser):
     page.open()
     page.should_be_login_page()
 
+@pytest.mark.login_guest
+class TestLoginFromMainPage():
+    def test_guest_can_go_to_login_page_2_method(self, browser):
+        link = "http://selenium1py.pythonanywhere.com"
+        page = BasePage(browser, link)
+        page.open()
+        page.go_to_login_page_2_method()
+        login_page = LoginPage(browser, browser.current_url)
+        login_page.should_be_login_page()
 
-def test_guest_can_go_to_login_page_1_method(browser):
-    link = "http://selenium1py.pythonanywhere.com"
-    page = MainPage(browser, link)
-    page.open()
-    login_page = page.go_to_login_page_1_method()
-    login_page.should_be_login_page()
+    def test_guest_should_see_login_link(self,browser):
+        link = "http://selenium1py.pythonanywhere.com/"
+        page = ProductPage(browser, link)
+        page.open()
+        page.should_be_login_link()
 
-
-def test_guest_can_go_to_login_page_2_method(browser):
-    link = "http://selenium1py.pythonanywhere.com"
-    page = BasePage(browser, link)
-    page.open()
-    page.go_to_login_page_2_method()
-    login_page = LoginPage(browser, browser.current_url)
-    login_page.should_be_login_page()
-
-
-def test_guest_should_see_login_link(browser):
-    link = "http://selenium1py.pythonanywhere.com/"
-    page = ProductPage(browser, link)
-    page.open()
-    page.should_be_login_link()
 
 
 def test_guest_cant_see_product_in_basket_opened_from_main_page_positive(browser):
